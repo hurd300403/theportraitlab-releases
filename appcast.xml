@@ -3,6 +3,22 @@
     <channel>
         <title>Secondlight</title>
         <item>
+            <title>3.21</title>
+            <pubDate>Tue, 10 Nov 2026 13:20:35 -0500</pubDate>
+            <sparkle:version>54</sparkle:version>
+            <sparkle:shortVersionString>3.21</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+            <sparkle:releaseNotesLink>https://hurd300403.github.io/theportraitlab-releases/Secondlight-v3.21.html</sparkle:releaseNotesLink>
+            <enclosure url="https://github.com/hurd300403/theportraitlab-releases/releases/download/v3.21/Secondlight-v3.21.dmg" length="55678371" type="application/octet-stream" sparkle:edSignature="L5IrwVUgPCC37LTBeJqadcGn3EcwHRl0Cco/vAh1QbMB+6Mk39Yo1ekMA+7JYeUNaV1+1SDuY9N4D9AxBuCqCQ==" />
+            <sparkle:deltas>
+                <enclosure url="https://github.com/hurd300403/theportraitlab-releases/releases/download/v3.21/Secondlight54-53.delta" sparkle:deltaFrom="53" length="3499426" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="860528" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="94riYA9eojVLf2l2+54RXrQsLchOoDa9uRqqxLls1nwm4gJ6MYyvOrfyXgXg9LI2WTT1zY2m7ops/0m2I430BQ==" />
+                <enclosure url="https://github.com/hurd300403/theportraitlab-releases/releases/download/v3.21/Secondlight54-51.delta" sparkle:deltaFrom="51" length="3633218" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="860528" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="CmiIOeNTot+xkd7fG55OZ/EZgsv2WBdfIBoxwMS5FKC09k/UpDoAC83cnGRfzjbgYHV/F+yRE1Xox2Aq2+UmCA==" />
+                <enclosure url="https://github.com/hurd300403/theportraitlab-releases/releases/download/v3.21/Secondlight54-50.delta" sparkle:deltaFrom="50" length="3681030" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="860528" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="lmQhlsFRDC5gAGIuirFa9KHoUlsYTVh+rU8WEwqIURgUNcczyUB1DzDbMJh7GRS0tj5QOgkPFTRi12WmqhSXAw==" />
+                <enclosure url="https://github.com/hurd300403/theportraitlab-releases/releases/download/v3.21/Secondlight54-43.delta" sparkle:deltaFrom="43" length="4882946" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="860528" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="HorLao4NMw7ihRYqDJm1qxtNKOBrFMNHWpn+MKiowte7bu55931EEpT0kN0h0pTvS8Gc9Bhr3DXdVFcAdAWNCg==" />
+                <enclosure url="https://github.com/hurd300403/theportraitlab-releases/releases/download/v3.21/Secondlight54-42.delta" sparkle:deltaFrom="42" length="5143178" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="860528" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="hAzJw2RdHv/KF+2KjhQ6xE2Yreyeq4WZUvkrcK6uwU2x3RzT4QGk8cxUraOsOF2Iu7Nvic16teTKhBTSo2lOBg==" />
+            </sparkle:deltas>
+        </item>
+        <item>
             <title>3.20.1</title>
             <pubDate>Tue, 03 Nov 2026 11:57:06 -0500</pubDate>
             <sparkle:version>53</sparkle:version>
@@ -32,22 +48,6 @@
                 <enclosure url="https://github.com/hurd300403/theportraitlab-releases/releases/download/v3.20/Secondlight51-42.delta" sparkle:deltaFrom="42" length="4836186" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="860528" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="RbbCu75Omml2cKDLoat4F1bfokp1hYk0SrEJcapfpjQ/NefjiQ7cs0dTjaswQLISStu2Xe2a2tipR3V1NhvdCQ==" />
                 <enclosure url="https://github.com/hurd300403/theportraitlab-releases/releases/download/v3.20/Secondlight51-41.delta" sparkle:deltaFrom="41" length="4843778" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="860528" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="wXIUN5lHST0npR/LGHd1COmLqAWSpOTldYrV6q8vYzJgwLcjiVlmu7W9RYO1n8+Nlyti9Qvad/mbZgS6xPmiCA==" />
                 <enclosure url="https://github.com/hurd300403/theportraitlab-releases/releases/download/v3.20/Secondlight51-40.delta" sparkle:deltaFrom="40" length="4877250" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="860528" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="VeQPsICouQ5r5KrDUCqSvUyAzs5luSjq+hFp+FTi/w4tPn0c7ZWILfs36+E7yI+jbCaApNdHH991+dEB3n3MAQ==" />
-            </sparkle:deltas>
-        </item>
-        <item>
-            <title>3.19.2</title>
-            <pubDate>Mon, 02 Nov 2026 20:16:46 -0500</pubDate>
-            <sparkle:version>50</sparkle:version>
-            <sparkle:shortVersionString>3.19.2</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
-            <sparkle:releaseNotesLink>https://hurd300403.github.io/theportraitlab-releases/Secondlight-v3.19.2.html</sparkle:releaseNotesLink>
-            <enclosure url="https://github.com/hurd300403/theportraitlab-releases/releases/download/v3.19.2/Secondlight-v3.19.2.dmg" length="55581671" type="application/octet-stream" sparkle:edSignature="TaF//R2KrEWY90tIAXajhfjsXypue4rSySeyqVrj3qgDEBc6jqFm8QI0AlONK2LLCHuO5AmyKAYBujXRmZ+QCg==" />
-            <sparkle:deltas>
-                <enclosure url="https://github.com/hurd300403/theportraitlab-releases/releases/download/v3.19.2/Secondlight50-43.delta" sparkle:deltaFrom="43" length="4432018" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="860528" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="rmf0mhbY2+kQW6St14whb1wKrmILu6z8Jzzx19hXRfy2hmOsuouglDS+rUPcxImD8m/nSTiZ/5f871XmQn4gAw==" />
-                <enclosure url="https://github.com/hurd300403/theportraitlab-releases/releases/download/v3.19.2/Secondlight50-42.delta" sparkle:deltaFrom="42" length="4785930" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="860528" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="ckve2GZPNtPG3jfwTrQvH4b//MaNBHPQyxXEKbug9AleDrE1eu00YpRVENST8ym3onDxDrX93DKZQUulFKi+DA==" />
-                <enclosure url="https://github.com/hurd300403/theportraitlab-releases/releases/download/v3.19.2/Secondlight50-41.delta" sparkle:deltaFrom="41" length="4806046" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="860528" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="n29l9Q7ZZ1tCiUm+a8f6qI+OlDG3AZjBWlz55wAWqolupHsEGJKhWcsiUGGqKqKUx5bovfQ2YsoX14EWaeU5BA==" />
-                <enclosure url="https://github.com/hurd300403/theportraitlab-releases/releases/download/v3.19.2/Secondlight50-40.delta" sparkle:deltaFrom="40" length="4861190" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="860528" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="UkLuv1vhs2SDXcNePg5qWBhB+IcsYvuyh3R6g267lAuXesKw5VrOB+Ldx2uQf43j9ood4iArKOjgsZ9RRQP2Dg==" />
-                <enclosure url="https://github.com/hurd300403/theportraitlab-releases/releases/download/v3.19.2/Secondlight50-39.delta" sparkle:deltaFrom="39" length="4886170" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="860528" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="Tcg24Zx9vayhk7VtUs89rOnJOkvOBMxpfGe5ypfPsozLYhWw15m4R6tLT4v/Ep6XUlq9iasOY5FvDqj9yeNxBA==" />
             </sparkle:deltas>
         </item>
     </channel>
